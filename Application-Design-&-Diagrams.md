@@ -2,6 +2,7 @@
 ![Diagram](https://github.com/mEEt126/TaskVault/blob/dev_meet/Data/architeture_final1.jpg)
 
 ### Task Vault App - Database Design (ER Diagram). 
+![Diagram](https://github.com/mEEt126/TaskVault/blob/dev_meet/Data/taskVault_ERDiagram.jpg)
 
 ### TaskVault App - Sequence Diagram
 
