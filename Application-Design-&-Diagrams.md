@@ -1,4 +1,9 @@
-### TaskVault App
+### TaskVault App - Architecture Diagram. 
+![Diagram](https://github.com/mEEt126/TaskVault/blob/dev_meet/Data/architeture_final1.jpg)
+
+### Task Vault App - Database Design (ER Diagram). 
+
+### TaskVault App - Sequence Diagram
 
 ![Diagram](https://github.com/mEEt126/TaskVault/blob/dev_meet/Data/TaskVault_SequenceDiagram.jpg)
 
@@ -26,6 +31,10 @@ a,b,c : Here all protected APIS/resources will validate user's/requests access t
 
 10. Mail will be send to users. 
 
-11. Users can log-out from applications. 
+11. Users can log-out from applications.  
+
+
+### TaskVault App - Deployment Diagram
+![Diagram](https://github.com/mEEt126/TaskVault/blob/dev_meet/Data/deployment-taskvault1.jpg)
 
 
